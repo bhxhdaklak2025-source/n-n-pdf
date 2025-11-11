@@ -1,0 +1,5 @@
+{
+  "name": "Công cụ giảm dung lượng tệp PDF",
+  "description": "Một công cụ web để nén các tệp PDF lớn trực tiếp trong trình duyệt của bạn, giúp tối ưu hóa dung lượng một cách nhanh chóng.",
+  "requestFramePermissions": []
+}
